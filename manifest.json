@@ -1,0 +1,15 @@
+{
+  "name": "Constituo",
+  "short_name": "Constituo",
+  "start_url": "/",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/Herolink303/Constituo/main/icon.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "theme_color": "#000000",
+  "background_color": "#000000"
+}
